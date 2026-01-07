@@ -1,0 +1,2 @@
+# Analisis-Spasial-Kepadatan-Penduduk-dan-Fasilitas-Kesehatan-di-Jawa-Timur
+Peta ini menampilkan hasil analisis hotspot kepadatan penduduk dan ketersediaan fasilitas kesehatan (faskes) pada tingkat kabupaten/kota di Provinsi Jawa Timur. Analisis dilakukan dengan mengombinasikan variabel kepadatan penduduk dan rasio faskes yang telah dinormalisasi dan diberi bobot untuk menghasilkan skor hotspot wilayah.
